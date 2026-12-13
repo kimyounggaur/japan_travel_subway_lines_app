@@ -108,7 +108,7 @@ select{font:16px/1.2 inherit;min-height:44px;padding:0 10px;border-radius:10px;b
 <body>
 <header>
 <h1>도쿄 여행 전철 동선</h1>
-<p>2026.12.31(목) – 2027.1.3(일) · 숙소 니시시나가와, JR 오사키역 도보 약 5분</p>
+<p>JR 오사키역 출발 기준 · 날짜별 동선, 여행지 경로, 경로 찾기</p>
 </header>
 <nav id="tabs" aria-label="날짜"></nav>
 <main>
@@ -134,9 +134,9 @@ select{font:16px/1.2 inherit;min-height:44px;padding:0 10px;border-radius:10px;b
 <section class="unk">
 <h2>아직 확인되지 않은 것</h2>
 <ul>
-<li>귀국 항공편과 공항이 정해지지 않아서, 1/3 경로는 나리타일 때만 맞아요.</li>
+<li>귀국 항공편과 공항이 정해지지 않아서, 넷째 날 경로는 나리타일 때만 맞아요.</li>
 <li>해리포터 스튜디오, 도쿄타워, 시부야는 날짜가 정해지지 않아 ‘선택’에 모았어요.</li>
-<li>1/2 오후 아키하바라에서 숙소로 돌아오는 길은 문서에 없어서 추정했어요.</li>
+<li>셋째 날 오후 아키하바라에서 오사키로 돌아오는 길은 문서에 없어서 추정했어요.</li>
 <li>세이부선 색은 공식 값을 찾지 못해 비슷한 주황색으로 넣었어요.</li>
 <li>폴더 이미지에는 오사키에서 하마마쓰초까지 3정거장으로 되어 있지만, 실제로는 4정거장이에요.</li>
 <li>운임은 각 철도회사 공식 운임표의 거리 구간으로 계산한 값이에요. 역 사이 거리는 도에이 공식 자료와 위키백과(JR) 값을 썼고, 이치가야–이다바시–스이도바시 구간 거리는 확실하지 않아요(운임 구간은 바뀌지 않아요).</li>
@@ -183,7 +183,7 @@ sakuradai:['사쿠라다이','桜台','SI05',220,400,'b'],nerima:['네리마','�
 narita:['나리타공항 제2·3터미널','空港第2ビル','',1880,730,'bl',1]
 };
 const NOTE={
-osaki:'숙소까지 도보 약 5분이에요. N\'EX는 이 역에 서지 않아요.',
+osaki:'N\'EX는 이 역에 서지 않아요.',
 shinagawa:'N\'EX와 야마노테선을 갈아타는 역이에요.',
 gotanda:'야마노테선과 도에이 아사쿠사선을 갈아타요. JR 개찰을 나와 도에이 개찰로 다시 들어가요.',
 yoyogi:'야마노테선에서 주오·소부선 각역정차(노란 선)로 갈아타요.',
@@ -210,11 +210,10 @@ const DIR={cw:'외선순환',ccw:'내선순환'},DIRJ={cw:'外回り',ccw:'内�
 const DAYS=[
 {id:'all',tab:'전체',date:'4일 동안',title:'전체 동선',c:'#14191f',tip:'날짜를 누르면 그날 타는 구간만 색으로 보여요. 지도에서 여행지 이름을 누르면 오사키에서 가는 경로와 운임이 나와요.',steps:[]},
 {id:'find',tab:'경로 찾기',sub:'운임·환승',date:'',title:'경로 찾기',c:'#0E7490',tip:'출발역과 도착역을 고르면 거리가 가장 짧은 경로를 찾아요. 여행지를 누르면 계획해 둔 경로가 나와요. 지도에서 역을 눌러 출발·도착으로 정할 수도 있어요.',steps:[]},
-{id:'d1231',tab:'12/31',sub:'목',date:'12월 31일 목요일',title:'도착하고 숙소로',c:'#1D4ED8',tip:'체크인은 16:00이에요. 아키하바라는 시간이 남을 때만 가는 선택 일정이에요.',steps:[
+{id:'day1',tab:'1일차',date:'첫째 날',title:'도착하고 오사키로',c:'#1D4ED8',tip:'체크인은 16:00이에요. 아키하바라는 시간이 남을 때만 가는 선택 일정이에요.',steps:[
  {l:'NEX',a:'narita',b:'shinagawa',how:'도쿄역을 거쳐 시나가와까지',note:'N\'EX는 오사키에 서지 않아서 시나가와에서 갈아타요.'},
- {l:'JY',a:'shinagawa',b:'osaki',d:'cw'},
- {w:'오사키역에서 숙소까지 걸어서 약 5분'}]},
-{id:'d0101',tab:'1/1',sub:'금',date:'1월 1일 금요일',title:'아사쿠사와 스카이트리',c:'#C2410C',tip:'고탄다에서 JR 개찰을 나와 도에이 아사쿠사선 개찰로 다시 들어가요.',steps:[
+ {l:'JY',a:'shinagawa',b:'osaki',d:'cw'}]},
+{id:'day2',tab:'2일차',date:'둘째 날',title:'아사쿠사와 스카이트리',c:'#C2410C',tip:'고탄다에서 JR 개찰을 나와 도에이 아사쿠사선 개찰로 다시 들어가요.',steps:[
  {l:'JY',a:'osaki',b:'gotanda',d:'cw'},
  {l:'A',a:'gotanda',b:'asakusa',how:'아사쿠사·오시아게 쪽으로 가는 열차'},
  {w:'센소지 둘러보기'},
@@ -222,14 +221,14 @@ const DAYS=[
  {g:'돌아오는 길'},
  {l:'A',a:'oshiage',b:'gotanda',how:'고탄다 쪽(남쪽)으로 가는 열차'},
  {l:'JY',a:'gotanda',b:'osaki',d:'ccw'}]},
-{id:'d0102',tab:'1/2',sub:'토',date:'1월 2일 토요일',title:'도쿄돔시티와 오후 선택',c:'#6D28D9',tip:'오후는 A 아키하바라, B 시부야, C 바로 귀가 중 하나예요. 지도는 A 기준이에요.',steps:[
+{id:'day3',tab:'3일차',date:'셋째 날',title:'도쿄돔시티와 오후 선택',c:'#6D28D9',tip:'오후는 A 아키하바라, B 시부야, C 바로 귀가 중 하나예요. 지도는 A 기준이에요.',steps:[
  {l:'JY',a:'osaki',b:'yoyogi',d:'cw'},
  {l:'JB',a:'yoyogi',b:'suidobashi',how:'노란 선 각역정차, 지바 방면',note:'주황색 주오선 쾌속이 아니라 노란 선 열차를 타요.'},
  {w:'東口(동쪽 출구)로 나와 도쿄돔시티'},
  {g:'오후 A 아키하바라'},
  {l:'JB',a:'suidobashi',b:'akihabara',how:'노란 선 각역정차, 지바 방면'},
  {l:'JY',a:'akihabara',b:'osaki',d:'cw',guess:1,note:'문서에 없는 귀갓길이라 추정한 경로예요.'}]},
-{id:'d0103',tab:'1/3',sub:'일',date:'1월 3일 일요일',title:'체크아웃하고 공항으로',c:'#0F766E',tip:'귀국 공항이 정해지지 않아서, 나리타일 때만 맞는 경로예요.',steps:[
+{id:'day4',tab:'4일차',date:'넷째 날',title:'체크아웃하고 공항으로',c:'#0F766E',tip:'귀국 공항이 정해지지 않아서, 나리타일 때만 맞는 경로예요.',steps:[
  {l:'JY',a:'osaki',b:'shinagawa',d:'ccw'},
  {l:'NEX',a:'shinagawa',b:'narita',how:'도쿄역을 거쳐 공항까지',guess:1,note:'조건부 경로예요.'}]},
 {id:'extra',tab:'선택',sub:'날짜 미정',date:'날짜 미정',title:'선택 방문지 3곳',c:'#6B7280',tip:'날짜가 정해지지 않은 곳이에요. 모두 오사키에서 출발하는 기준이에요.',steps:[
@@ -244,7 +243,7 @@ const DAYS=[
  {l:'JY',a:'osaki',b:'shibuya',d:'cw',note:'시부야 PARCO는 1/1~1/2 휴관이에요.'}]}
 ];
 const TAGS=[
- {x:900,y:1262,t:'숙소',c:'#14191f',from:'osaki'},
+ {x:900,y:1262,t:'출발 기준',c:'#14191f',from:'osaki'},
  {x:1040,y:500,t:'도쿄돔시티',c:'#6D28D9',dest:'dome'},
  {x:1610,y:410,t:'센소지',c:'#C2410C',dest:'sensoji'},
  {x:1740,y:180,t:'스카이트리·소라마치',c:'#C2410C',dest:'skytree'},
@@ -370,9 +369,9 @@ const SRC={o:'공식',r:'라쿠라쿠',u:'비공식',n:'확인 못 함'};
 // ---- planned routes from Osaki ----
 const stp=(d,i)=>DAYS.find(x=>x.id===d).steps[i];
 const DEST={
- dome:{t:'도쿄돔시티',to:'suidobashi',steps:[stp('d0102',0),stp('d0102',1),stp('d0102',2)]},
- sensoji:{t:'센소지',to:'asakusa',steps:[stp('d0101',0),stp('d0101',1),{w:'A3~A5 출구 쪽으로 나와 센소지까지 걸어가요'}]},
- skytree:{t:'스카이트리·소라마치',to:'oshiage',steps:[stp('d0101',0),{l:'A',a:'gotanda',b:'oshiage',how:'아사쿠사·오시아게 쪽으로 가는 열차'},{w:'B3 또는 A2 출구로 나와 소라마치·스카이트리'}]},
+ dome:{t:'도쿄돔시티',to:'suidobashi',steps:[stp('day3',0),stp('day3',1),stp('day3',2)]},
+ sensoji:{t:'센소지',to:'asakusa',steps:[stp('day2',0),stp('day2',1),{w:'A3~A5 출구 쪽으로 나와 센소지까지 걸어가요'}]},
+ skytree:{t:'스카이트리·소라마치',to:'oshiage',steps:[stp('day2',0),{l:'A',a:'gotanda',b:'oshiage',how:'아사쿠사·오시아게 쪽으로 가는 열차'},{w:'B3 또는 A2 출구로 나와 소라마치·스카이트리'}]},
  akiba:{t:'아키하바라 전자상가',to:'akihabara',steps:[{l:'JY',a:'osaki',b:'akihabara',d:'ccw'},{w:'電気街口(전자상가 출구)로 나가요'}]},
  shibuya:{t:'시부야 거리',to:'shibuya',steps:[stp('extra',8)]},
  tower:{t:'도쿄타워',to:'hamamatsucho',steps:[stp('extra',5),stp('extra',6)]},
@@ -531,7 +530,7 @@ document.getElementById('zout').onclick=()=>zoom(1.35);
 document.getElementById('zfit').onclick=fit;
 // sheet
 const sheet=document.getElementById('sheet'),shc=document.getElementById('shc');
-const dayName={d1231:'12/31',d0101:'1/1',d0102:'1/2',d0103:'1/3',extra:'선택'};
+const dayName={day1:'1일차',day2:'2일차',day3:'3일차',day4:'4일차',extra:'선택'};
 function openSheet(id){
  const [kr,jp,num]=S[id],lines=ON[id]||[],days=[...(USE[id]||[])];
  shc.innerHTML=`<h3 id="sh">${esc(kr)}</h3><div class="jp">${esc(jp)}${num?' · '+esc(num):''}</div>
@@ -592,7 +591,7 @@ function stepHTML(s,i,d){
  const dir=s.d?`${DIR[s.d]} <span class="jp">${DIRJ[s.d]}</span>`:'';
  const how=[dir,s.how?esc(s.how):''].filter(Boolean).join(' · ');
  const cnt=s.l==='NEX'?'':` · <b>${n}정거장</b>`;
- return `<li><button class="step" data-i="${i}" aria-pressed="${pressed}"><span class="badge" style="background:${l.c};color:${l.t}">${s.l==='NEX'?"N'EX":s.l}</span><span><span class="route">${esc(S[s.a][0])} → ${esc(S[s.b][0])}${s.guess?'<span class="flag">'+(d.id==='d0103'?'조건부':'추정')+'</span>':''}<br><span class="jp">${esc(S[s.a][1])} → ${esc(S[s.b][1])}</span></span><span class="meta">${esc(l.n)}${how?' · '+how:''}${cnt}</span>${s.note?`<span class="note">${esc(s.note)}</span>`:''}</span></button></li>`;
+ return `<li><button class="step" data-i="${i}" aria-pressed="${pressed}"><span class="badge" style="background:${l.c};color:${l.t}">${s.l==='NEX'?"N'EX":s.l}</span><span><span class="route">${esc(S[s.a][0])} → ${esc(S[s.b][0])}${s.guess?'<span class="flag">'+(d.id==='day4'?'조건부':'추정')+'</span>':''}<br><span class="jp">${esc(S[s.a][1])} → ${esc(S[s.b][1])}</span></span><span class="meta">${esc(l.n)}${how?' · '+how:''}${cnt}</span>${s.note?`<span class="note">${esc(s.note)}</span>`:''}</span></button></li>`;
 }
 function renderSide(){
  const d=DAYS.find(x=>x.id===cur);
