@@ -469,7 +469,7 @@ function onClick(e) {
 }
 
 function addToTrip(s) {
-  import('./trip.js').then((m) => m.addStation(s)).then(() => toast(`${s.ko}역을 내 여행에 담았습니다`)).catch(() => toast('내 여행에 담지 못했습니다'));
+  import('./trip.js').then((m) => m.addStation(s)).then((ok) => ok && toast(`${s.ko}역을 내 여행에 담았습니다`)).catch(() => toast('내 여행에 담지 못했습니다'));
 }
 
 // ---------- 라우터에서 부르는 곳 ----------

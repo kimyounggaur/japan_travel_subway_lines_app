@@ -190,7 +190,7 @@ function selectStation(key) {
         ? h('button', { class: 'btn primary', onclick: () => go(`city/${C.city.id}`, { from: pending.ref, to: ref }) }, '여기로 도착')
         : h('button', { class: 'btn primary', onclick: () => { C.pending = { key, ref }; closeSheet(); toast(`${st.ko}에서 출발합니다. 도착할 역을 누르세요`); } }, '여기서 출발'),
       h('a', { class: 'btn', href: `#/map?s=${ref}` }, '실제 지도에서 보기'),
-      h('button', { class: 'btn', onclick: () => import('./trip.js').then((m) => m.addStation(nat)).then(() => toast(`${st.ko}역을 내 여행에 담았습니다`)) }, '내 여행에 담기'),
+      h('button', { class: 'btn', onclick: () => import('./trip.js').then((m) => m.addStation(nat)).then((ok) => ok && toast(`${st.ko}역을 내 여행에 담았습니다`)) }, '내 여행에 담기'),
     ),
     h('div', { class: 'sec' }, '이 그림에서 지나는 노선'),
     h('ul', { class: 'list' }, linesAt(key).map((L) => h('li', {}, h('button', { onclick: () => selectLine(L.id) },

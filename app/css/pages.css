@@ -62,3 +62,35 @@ a.card:hover, a.card:focus-visible { border-color: var(--accent); }
   #v-city .sheet:not([hidden]) ~ .cityhead { left: 380px; }
 }
 .citymap:not(.near) .st:not(.major):not(.on) text { display: none; }
+
+/* ---------- 내 여행 ---------- */
+.trip .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.trip input:not([type=file]), .trip select { min-height: 40px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); padding: 0 10px; font: inherit; }
+.trip-label { display: grid; gap: 6px; font-weight: 700; margin: 8px 0 16px; }
+.trip-name { font-size: 18px; font-weight: 700; }
+.trip-empty, .trip-import { border: 1px dashed var(--line); border-radius: 14px; padding: 14px 16px; margin: 12px 0; }
+.trip-import { border-style: solid; border-color: var(--ink); }
+.trip .m { color: var(--sub); font-size: 13px; }
+.trip .day { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 14px 0; }
+.trip .day.inbox { background: var(--panel); }
+.trip .day-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.trip .day-head h2 { margin: 0; font-size: 17px; }
+.trip .day-label { flex: 1 1 90px; min-width: 0; font-weight: 700; }
+.trip .day-date { flex: 0 0 auto; width: 150px; }
+.trip .items { list-style: none; margin: 10px 0 4px; padding: 0; display: grid; gap: 6px; }
+.trip .item { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.trip .item:first-child { border-top: 0; }
+.trip .item .kind { font-size: 12px; font-weight: 700; color: var(--sub); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; }
+.trip .item .what a { color: var(--ink); text-decoration: none; }
+.trip .item .what .jp { color: var(--sub); font-size: 13px; }
+.trip .item .tools { grid-column: 2; display: flex; gap: 6px; align-items: center; }
+.trip .icon { min-width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-weight: 700; }
+.trip .icon[disabled] { opacity: .35; }
+.trip .note-add { display: flex; gap: 8px; margin-top: 8px; }
+.trip .note-add input { flex: 1; min-width: 0; }
+.trip .btn.file { cursor: pointer; }
+.trip .btn.danger { color: light-dark(#b42318, #ff8a7a); border-color: currentColor; }
+@media (min-width: 640px) {
+  .trip .item { grid-template-columns: auto 1fr auto; }
+  .trip .item .tools { grid-column: auto; }
+}

@@ -55,7 +55,7 @@ export async function renderRoute(data, params, { draw }) {
   nodes.push(...cards);
   nodes.push(h('div', { class: 'row' },
     h('button', { class: 'btn', onclick: () => share() }, '주소 복사해서 공유'),
-    h('button', { class: 'btn', onclick: () => import('./trip.js').then((m) => m.addRoute(from, to)).then(() => toast('내 여행에 경로를 담았습니다')) }, '내 여행에 담기')));
+    h('button', { class: 'btn', onclick: () => import('./trip.js').then((m) => m.addRoute(from, to)).then((ok) => toast(ok ? '내 여행에 경로를 담았습니다' : '이미 담긴 경로입니다')) }, '내 여행에 담기')));
   nodes.push(h('p', { class: 'disclaimer' }, DISCLAIMER, ' 정거장 수는 그 노선의 모든 역에 선다고 보고 센 수이고, 거리는 선로를 따라 어림한 값입니다.'));
   select(0);
   return nodes;
