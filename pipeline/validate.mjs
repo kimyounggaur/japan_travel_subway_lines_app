@@ -8,9 +8,11 @@ const S = st.rows.length, L = ln.rows.length;
 if (sr.rows.length !== S) errors.push('search.json 줄 수가 역 수와 다름');
 for (const r of st.rows) {
   if (!r[2]) errors.push(`한국어 이름 없음: ${r[1]}`);
+  else if (/[\u3040-\u30ff\u3400-\u9fff]/.test(r[2])) errors.push(`한국어 이름에 일본 글자가 남음: ${r[1]} → ${r[2]}`);
   if (!(r[3] > 20 && r[3] < 46 && r[4] > 122 && r[4] < 154)) errors.push(`좌표가 일본 밖: ${r[1]}`);
   for (const l of r[6]) if (l < 0 || l >= L) errors.push(`없는 노선 번호: ${r[1]}`);
 }
+for (const r of ln.rows) if (/[\u3040-\u30ff\u3400-\u9fff]/.test(r[1])) errors.push(`노선 한국어 이름에 일본 글자가 남음: ${r[0]} → ${r[1]}`);
 for (const [a, b, l, km] of g.edges) {
   if (a >= S || b >= S || l >= L) errors.push('graph 번호 범위 밖');
   if (!(km > 0 && km < 400)) errors.push(`이상한 거리 ${km} (${st.rows[a][1]}-${st.rows[b][1]})`);

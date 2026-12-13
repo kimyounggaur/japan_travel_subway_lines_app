@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'nod
 import { createHash } from 'node:crypto';
 import { orderLine, toSequences } from './lib/topology.mjs';
 import { dist, simplify, mergeLines, tileOf, tileBounds, clipLine, inPolygon, round, lineLength } from './lib/geo.mjs';
-import { readCsv, stationKo, lineKo, operatorKo } from './lib/names.mjs';
+import { readCsv, stationKo, lineKo, operatorKo, segmentKo } from './lib/names.mjs';
 import { kataToHira } from './lib/kana2hangul.mjs';
 import { SOURCES } from './sources.mjs';
 
@@ -234,6 +234,20 @@ const stationsOut = stationsRaw.map((s, i) => {
   const rank = hubs.has(s.name) ? 0 : shin ? 1 : ls.length >= 3 ? 2 : ls.length === 2 ? 3 : 4;
   return { i, id: s.station_id, ja: s.name, ko: nm.ko, lat: round(s.lat, 5), lng: round(s.lng, 5), rank, lines: [...stLines[i]].sort((a, b) => a - b), grade: nm.grade, src: nm.src, pref: prefOf(pos(s)), kana: s.name_kana ? kataToHira(s.name_kana.normalize('NFKC')) : '', romaji: s.name_romaji || '' };
 });
+// 읽기가 없는 역: 같은 이름의 다른 역 읽기, 그다음 낱말 나누기
+{
+  const known = new Map();
+  for (const o of stationsOut) if (o.src !== 'none' && !known.has(o.ja)) known.set(o.ja, o.ko);
+  const left = [];
+  for (const o of stationsOut) {
+    if (o.src !== 'none') continue;
+    const core = o.ja.replace(/[（(][^）)]*[）)]/g, '').replace(/[･・]/g, '・');
+    let ko = known.get(o.ja) || known.get(core);
+    if (!ko) ko = core.split('・').map((p) => known.get(p) || segmentKo(p, dict)).every(Boolean) ? core.split('・').map((p) => known.get(p) || segmentKo(p, dict)).join('·') : null;
+    if (ko) { o.ko = ko; o.src = 'segment'; } else left.push(o.ja);
+  }
+  if (left.length) warn(`읽기를 못 찾은 역 ${left.length}개 (station-names.csv에 적어 주세요): ${left.join(', ')}`);
+}
 report.names = gradeCount;
 for (const h of hubs) if (!byName.has(normJa(h))) warn(`hubs.csv의 역이 자료에 없음: ${h}`);
 log('역 이름 등급', JSON.stringify(gradeCount));
