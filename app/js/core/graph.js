@@ -61,10 +61,12 @@ function near(a, b) {
 // opts.noShinkansen, opts.transferMin
 export function findRoute(G, from, to, opts = {}) {
   if (from === to) return null;
-  const { ride, walk, through, linesAt, lines, L } = G;
+  const { ride, walk, through, linesAt, lines } = G;
+  const L = G.L + 1; // 마지막 칸: 걸어서 막 도착한 상태(또 걷지 않음)
   const xfer = opts.transferMin ?? TRANSFER_MIN;
   const banned = (l) => opts.noShinkansen && lines[l].cls === 'shinkansen';
-  const OFF = L - 1; // 열차 밖(역에 서 있음)
+  const OFF = L - 2; // 열차 밖(역에 서 있음)
+  const WK = L - 1;
   const key = (s, l) => s * L + l;
   const dist = new Map();
   const prev = new Map();
@@ -82,10 +84,12 @@ export function findRoute(G, from, to, opts = {}) {
     if (d > (dist.get(k) ?? Infinity)) continue;
     const s = Math.floor(k / L), l = k % L;
     if (goals.has(s)) { goal = k; break; }
-    if (l === OFF) {
+    if (l === OFF || l === WK) {
       const atStart = starts.has(s) && d === 0;
-      for (const nl of linesAt[s]) if (!banned(nl)) relax(key(s, nl), d + (atStart ? 0 : xfer) + (BOARD_EXTRA[lines[nl].cls] || 0), k, 'board');
-      for (const [n, m] of walk[s]) if (!starts.has(n)) relax(key(n, OFF), d + m / WALK_M_PER_MIN + (atStart ? xfer / 2 : 0), k, 'walk');
+      const fromStartWalk = l === WK && prev.get(k)?.[0] != null && starts.has(Math.floor(prev.get(k)[0] / L)) && dist.get(prev.get(k)[0]) === 0;
+      const boardCost = atStart ? 0 : fromStartWalk ? TRANSFER_MIN / 2 : xfer;
+      for (const nl of linesAt[s]) if (!banned(nl)) relax(key(s, nl), d + boardCost + (BOARD_EXTRA[lines[nl].cls] || 0), k, 'board');
+      if (l === OFF) for (const [n, m] of walk[s]) if (!starts.has(n)) relax(key(n, WK), d + m / WALK_M_PER_MIN, k, 'walk');
     } else {
       for (const [n, nl, km] of ride[s]) if (nl === l) relax(key(n, l), d + (km / (SPEED[lines[l].cls] || 40)) * 60, k, 'ride');
       relax(key(s, OFF), d, k, 'alight');
@@ -99,7 +103,7 @@ export function findRoute(G, from, to, opts = {}) {
   for (let k = goal; prev.has(k);) {
     const [p, how] = prev.get(k);
     if (p == null) break;
-    steps.push({ from: Math.floor(p / L), to: Math.floor(k / L), line: k % L === OFF ? null : k % L, how });
+    steps.push({ from: Math.floor(p / L), to: Math.floor(k / L), line: k % L >= OFF ? null : k % L, how });
     k = p;
   }
   steps.reverse();

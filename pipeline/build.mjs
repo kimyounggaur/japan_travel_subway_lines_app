@@ -226,12 +226,25 @@ for (const [a, b, l] of edgesOut) { stLines[a].add(l); stLines[b].add(l); }
 for (const L of lines) if (!L.service) for (const s of stationsByLine.get(L.key)) stLines[stIdx.get(s.station_id)].add(lineIdx.get(L.key));
 
 const gradeCount = { a: 0, b: 0, c: 0, h: 0 };
+// 같은 이름 역이 여럿이면 노선이 가장 많은 역(신칸센 우선) 근처 1.5km 안만 '가장 큰 역'으로 친다
+const hubKeep = new Set();
+{
+  const real = (i) => [...stLines[i]].filter((l) => !lines[l].service);
+  const score = (i) => real(i).length + (real(i).some((l) => lines[l].cls === 'shinkansen') ? 100 : 0) + (real(i).some((l) => /旅客鉄道/.test(lines[l].op)) ? 10 : 0);
+  const byJa = new Map();
+  stationsRaw.forEach((s, i) => { if (hubs.has(s.name)) { if (!byJa.has(s.name)) byJa.set(s.name, []); byJa.get(s.name).push(i); } });
+  for (const idx of byJa.values()) {
+    const best = idx.reduce((a, b) => (score(b) > score(a) ? b : a));
+    const B = stationsRaw[best];
+    for (const i of idx) { const s = stationsRaw[i]; const dy = (s.lat - B.lat) * 111, dx = (s.lng - B.lng) * 91; if (Math.hypot(dx, dy) <= 1.5) hubKeep.add(i); }
+  }
+}
 const stationsOut = stationsRaw.map((s, i) => {
   const nm = stationKo(s, manualStations);
   gradeCount[nm.grade]++;
   const ls = [...stLines[i]].filter((l) => !lines[l].service);
   const shin = ls.some((l) => lines[l].cls === 'shinkansen');
-  const rank = hubs.has(s.name) ? 0 : shin ? 1 : ls.length >= 3 ? 2 : ls.length === 2 ? 3 : 4;
+  const rank = hubKeep.has(i) ? 0 : shin ? 1 : ls.length >= 3 ? 2 : ls.length === 2 ? 3 : 4;
   return { i, id: s.station_id, ja: s.name, ko: nm.ko, lat: round(s.lat, 5), lng: round(s.lng, 5), rank, lines: [...stLines[i]].sort((a, b) => a - b), grade: nm.grade, src: nm.src, pref: prefOf(pos(s)), kana: s.name_kana ? kataToHira(s.name_kana.normalize('NFKC')) : '', romaji: s.name_romaji || '' };
 });
 // 읽기가 없는 역: 같은 이름의 다른 역 읽기, 그다음 낱말 나누기
