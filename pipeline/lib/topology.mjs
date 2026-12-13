@@ -3,6 +3,7 @@ import { dist, projectToSegment } from './geo.mjs';
 
 const KEY = (p) => `${p[0].toFixed(5)},${p[1].toFixed(5)}`;
 const SNAP_M = 500; // 역을 선로에 내려놓는 최대 거리
+const PARALLEL_M = 150; // 가장 가까운 선로보다 이만큼 안쪽이면 나란한 선로에도 올림
 
 /**
  * @param {Array<Array<[number,number]>>} tracks  선로 조각(LineString 좌표 목록)
@@ -45,6 +46,7 @@ export function orderLine(tracks, stations) {
   const unplaced = [];
   for (const s of stations) {
     let best = null;
+    const cands = [];
     for (let k = 0; k < segs.length; k++) {
       const a = nodes[segs[k][0]].p, b = nodes[segs[k][1]].p;
       // 빠른 거르기 (약 0.01도 ≈ 1km)
@@ -52,11 +54,16 @@ export function orderLine(tracks, stations) {
       const miny = Math.min(a[1], b[1]) - 0.008, maxy = Math.max(a[1], b[1]) + 0.008;
       if (s.pt[0] < minx || s.pt[0] > maxx || s.pt[1] < miny || s.pt[1] > maxy) continue;
       const r = projectToSegment(s.pt, a, b);
+      if (r.d <= SNAP_M) cands.push({ k, ...r });
       if (!best || r.d < best.d) best = { k, ...r };
     }
     if (best && best.d <= SNAP_M) {
-      if (!onSeg.has(best.k)) onSeg.set(best.k, []);
-      onSeg.get(best.k).push({ t: best.t, sid: s.id, q: best.q, d: best.d });
+      // 나란히 달리는 선로(복복선 등)에도 같은 역을 올린다
+      for (const c of cands) {
+        if (c.d > best.d + PARALLEL_M) continue;
+        if (!onSeg.has(c.k)) onSeg.set(c.k, []);
+        onSeg.get(c.k).push({ t: c.t, sid: s.id, q: c.q, d: c.d });
+      }
     } else unplaced.push(s);
   }
 

@@ -79,7 +79,7 @@ export const LOANWORDS = [
   ['ゲートウェイ', '게이트웨이'], ['ニュータウン', '뉴타운'], ['センター', '센터'], ['ターミナル', '터미널'],
   ['テレポート', '텔레포트'], ['ビッグサイト', '빅사이트'], ['スタジアム', '스타디움'], ['ガーデン', '가든'],
   ['パーク', '파크'], ['タウン', '타운'], ['ドーム', '돔'], ['ヒルズ', '힐스'], ['ハイツ', '하이츠'],
-  ['シティ', '시티'], ['ポート', '포트'], ['ビル', '빌딩'], ['リゾート', '리조트'], ['ランド', '랜드'],
+  ['シティ', '시티'], ['ポート', '포트'], ['ビル', '빌딩'], ['リゾート', '리조트'],
   ['キャンパス', '캠퍼스'], ['フェリー', '페리'], ['ホテル', '호텔'], ['プラザ', '플라자'], ['モール', '몰'],
   ['スポーツ', '스포츠'], ['テクノ', '테크노'], ['サイエンス', '사이언스'], ['アリーナ', '아레나'],
   ['ワールド', '월드'], ['グリーン', '그린'], ['ステーション', '스테이션'], ['インター', '인터'],
@@ -98,7 +98,7 @@ export function kanaToHangul(input) {
   let pendingSokuon = false;
   let first = true;
   for (let i = 0; i < s.length; ) {
-    if (/[\uac00-\ud7a3]/.test(s[i])) { // 이미 한글(외래어 사전)
+    if (/[\uac00-\ud7a30-9A-Za-z· ]/.test(s[i])) { // 이미 한글(외래어 사전·번역), 숫자, 로마자, 띄어쓰기는 그대로
       if (pendingSokuon && out.length) out[out.length - 1] = addFinal(out[out.length - 1], 'ㅅ');
       pendingSokuon = false; out.push(s[i]); prevVowel = ''; first = false; i++; continue;
     }
@@ -112,11 +112,14 @@ export function kanaToHangul(input) {
       prevVowel = 'n'; i++; first = false; continue;
     }
     // 장음: 앞 모음에 따라 う·お·い를 버림 (가타카나는 ー로 장음을 적으므로 제외)
-    if (!pendingSokuon && out.length && !isKata && !YOON[two]) {
+    // 낱말 경계로 보이는 곳(の 뒤의 うち·うえ·お, 뒤에 ん이 오는 おん·うん 등)은 장음으로 보지 않음
+    const nx = kataToHira(s[i + 1] || '');
+    const prevKana = kataToHira(s[i - 1] || '');
+    const boundary = nx === 'ん' || (prevKana === 'の' && (ch === 'お' || (ch === 'う' && (nx === 'ち' || nx === 'え'))));
+    if (!pendingSokuon && out.length && !isKata && !YOON[two] && !boundary) {
       if (ch === 'う' && (prevVowel === 'o' || prevVowel === 'u')) { i++; continue; }
       if (ch === 'お' && prevVowel === 'o') { i++; continue; }
       if (ch === 'い' && prevVowel === 'i') { i++; continue; }
-      if (ch === 'あ' && prevVowel === 'a') { i++; continue; }
     }
     let key = null; let val = null;
     if (YOON[two]) { key = two; val = YOON[two]; }
@@ -164,6 +167,7 @@ export function romajiToKana(input) {
     const c = s[i];
     if (c === "'") { i++; continue; }
     if ('aiueo'.includes(c)) { out += 'あいうえお'[VIDX[c]]; i++; continue; }
+    if (c === 'm' && /[bpm]/.test(s[i + 1] || '')) { out += 'ん'; i++; continue; } // Shimbashi
     // 촉음
     if (c === s[i + 1] && c !== 'n' && /[bcdfghjkmpqrstvwxyz]/.test(c)) { out += 'っ'; i++; continue; }
     if (c === 't' && s[i + 1] === 'c' && s[i + 2] === 'h') { out += 'っ'; i++; continue; }
@@ -172,7 +176,6 @@ export function romajiToKana(input) {
       if (nx === "'" ) { out += 'ん'; i += 2; continue; }
       if (nx === undefined || !/[aiueoy]/.test(nx)) { out += 'ん'; i++; continue; }
     }
-    if (c === 'm' && /[bpm]/.test(s[i + 1] || '')) { out += 'ん'; i++; continue; } // Shimbashi
     let hit = false;
     for (const [r, k] of R2K) {
       if (s.startsWith(r, i)) { out += k; i += r.length; hit = true; break; }

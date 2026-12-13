@@ -126,3 +126,46 @@ export function inPolygon(pt, geom) {
 }
 
 export const round = (v, d = 5) => Math.round(v * 10 ** d) / 10 ** d;
+
+/** 끝점이 맞닿은 선 조각을 이어 긴 선으로 (갈림길에서는 끊음) */
+export function mergeLines(pieces) {
+  const key = (p) => `${p[0].toFixed(5)},${p[1].toFixed(5)}`;
+  const ends = new Map();
+  const add = (k, i) => { if (!ends.has(k)) ends.set(k, []); ends.get(k).push(i); };
+  pieces.forEach((c, i) => { add(key(c[0]), i); add(key(c[c.length - 1]), i); });
+  const used = new Uint8Array(pieces.length);
+  const out = [];
+  const nextAt = (k, self) => {
+    const l = ends.get(k);
+    if (!l || l.length !== 2) return -1; // 끝이거나 갈림길
+    const o = l[0] === self ? l[1] : l[0];
+    return used[o] || o === self ? -1 : o;
+  };
+  for (let i = 0; i < pieces.length; i++) {
+    if (used[i]) continue;
+    used[i] = 1;
+    let line = pieces[i].slice();
+    // 뒤로 잇기
+    for (let cur = i;;) {
+      const k = key(line[line.length - 1]);
+      const o = nextAt(k, cur);
+      if (o < 0) break;
+      used[o] = 1;
+      const c = pieces[o];
+      line = line.concat((key(c[0]) === k ? c : c.slice().reverse()).slice(1));
+      cur = o;
+    }
+    // 앞으로 잇기
+    for (let cur = i;;) {
+      const k = key(line[0]);
+      const o = nextAt(k, cur);
+      if (o < 0) break;
+      used[o] = 1;
+      const c = pieces[o];
+      line = (key(c[c.length - 1]) === k ? c : c.slice().reverse()).slice(0, -1).concat(line);
+      cur = o;
+    }
+    out.push(line);
+  }
+  return out;
+}
