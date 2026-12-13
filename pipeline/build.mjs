@@ -390,6 +390,7 @@ sizes['graph.json'] = writeJson('graph.json', {
 sizes['search.json'] = writeJson('search.json', { rows: stationsOut.map((s) => [s.kana, s.romaji.toLowerCase()]) });
 const meta = {
   version: new Date().toISOString().slice(0, 10),
+  asOf: { stations: '2025년판', tracks: '2023년판' }, // 국토수치정보 철도 데이터(N02) 판
   built: new Date().toISOString(),
   counts: { stations: stationsOut.length, lines: lines.filter((l) => !l.service).length, services: svcOut.length, edges: edgesOut.length, xfers: xfers.size },
   prefs: prefFeatures.map((f) => f.name),

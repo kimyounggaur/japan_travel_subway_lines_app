@@ -10,6 +10,9 @@
   --st: light-dark(#ffffff, #0e1317);
   --accent: light-dark(#1d4ed8, #7aa2ff);
   --warn: light-dark(#9a5b00, #f0b45a);
+  --land: light-dark(#ece9e2, #1c2329);
+  --cls-shinkansen: light-dark(#1A5FB4, #6ea8ff);
+  --cls-jr: light-dark(#2f8a4f, #5cc483);
   --shadow: 0 2px 10px #0003;
   --radius: 14px;
   --tap: 44px;
