@@ -1,23 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2800" height="1900" viewBox="0 0 2800 1900">
 <rect width="2800" height="1900" fill="#F7F5F0"/>
 <rect x="30" y="200" width="2060" height="1490" rx="28" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
-<text x="60" y="92" font-family="Noto Sans CJK KR" font-size="52" font-weight="700" fill="#1F2933" text-anchor="start">도쿄 가족여행 전철 동선 노선도</text>
-<text x="60" y="146" font-family="Noto Sans CJK KR" font-size="24" font-weight="400" fill="#5B6673" text-anchor="start">JR 오사키역 출발 기준  ·  교통편 최신본(2026.12.11) 기준</text>
+<text x="60" y="92" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="52" font-weight="700" fill="#1F2933" text-anchor="start">도쿄 가족여행 전철 동선 노선도</text>
+<text x="60" y="146" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="24" font-weight="400" fill="#5B6673" text-anchor="start">JR 오사키역 출발 기준  ·  교통편 최신본(2026.12.11) 기준</text>
 <rect x="1720" y="58" width="46" height="14" rx="7" fill="#80C241"/>
-<text x="1778" y="71" font-family="Noto Sans CJK KR" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">JR 야마노테선</text>
+<text x="1778" y="71" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">JR 야마노테선</text>
 <rect x="2080" y="58" width="46" height="14" rx="7" fill="#FFD400"/>
-<text x="2138" y="71" font-family="Noto Sans CJK KR" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">JR 주오·소부선 각역정차</text>
+<text x="2138" y="71" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">JR 주오·소부선 각역정차</text>
 <rect x="2440" y="58" width="46" height="14" rx="7" fill="#E85298"/>
-<text x="2498" y="71" font-family="Noto Sans CJK KR" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">도에이 아사쿠사선</text>
+<text x="2498" y="71" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">도에이 아사쿠사선</text>
 <rect x="1720" y="108" width="46" height="14" rx="7" fill="#F39800"/>
-<text x="1778" y="121" font-family="Noto Sans CJK KR" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">세이부 이케부쿠로·도시마선</text>
+<text x="1778" y="121" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">세이부 이케부쿠로·도시마선</text>
 <rect x="2080" y="108" width="46" height="14" rx="7" fill="#D7141A"/>
-<text x="2138" y="121" font-family="Noto Sans CJK KR" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">나리타 익스프레스(N'EX)</text>
+<text x="2138" y="121" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="500" fill="#1F2933" text-anchor="start">나리타 익스프레스(N'EX)</text>
 <rect x="2440" y="108" width="46" height="14" rx="7" fill="#CBD2DA"/>
-<text x="2498" y="121" font-family="Noto Sans CJK KR" font-size="19" font-weight="500" fill="#5B6673" text-anchor="start">이번 여행에서 안 타는 구간</text>
+<text x="2498" y="121" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="500" fill="#5B6673" text-anchor="start">이번 여행에서 안 타는 구간</text>
 <polyline points="960,1380 820,1380 700,1380 640,1380 580,1320 580,1280 580,1200 580,1120 580,1050 580,970 580,890 580,810 580,730 580,650 580,630 630,580 700,580 800,580 900,580 1000,580 1100,580 1190,580 1280,580 1350,580 1400,630 1400,660 1400,725 1400,800 1400,890 1400,980 1400,1060 1400,1140 1400,1220 1400,1320 1340,1380 1300,1380 1210,1380 1100,1380 960,1380" fill="none" stroke="#CBD2DA" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
 <polyline points="580,1050 490,1050" fill="none" stroke="#CBD2DA" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
-<polyline points="1400,800 1400,800" fill="none" stroke="#CBD2DA" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
 <polyline points="1800,480 1880,480" fill="none" stroke="#CBD2DA" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
 <polyline points="820,1380 820,1550" fill="none" stroke="#CBD2DA" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
 <polyline points="960,1380 820,1380 700,1380 640,1380 580,1320 580,1280 580,1200 580,1120 580,1050 580,970 580,890 580,810 580,730 580,650" fill="none" stroke="#80C241" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
@@ -29,7 +28,7 @@
 <polyline points="1100,1380 1100,1465 1450,1465 1450,980 1660,980" fill="none" stroke="#D7141A" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
 <polyline points="1750,980 1940,980" fill="none" stroke="#D7141A" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
 <line x1="1660" y1="980" x2="1750" y2="980" stroke="#D7141A" stroke-width="12" stroke-dasharray="10 10"/>
-<text x="1705" y="1012" font-family="Noto Sans CJK KR" font-size="15" font-weight="400" fill="#5B6673" text-anchor="middle">약 60km</text>
+<text x="1705" y="1012" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="400" fill="#5B6673" text-anchor="middle">약 60km</text>
 <line x1="960" y1="1380" x2="960" y2="1475" stroke="#4B5563" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>
 <line x1="1400" y1="1220" x2="1310" y2="1290" stroke="#4B5563" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>
 <line x1="1400" y1="1140" x2="1520" y2="1140" stroke="#1F2933" stroke-width="18" stroke-linecap="round"/>
@@ -66,66 +65,67 @@
 <circle cx="1300" cy="1380" r="8" fill="#fff" stroke="#80C241" stroke-width="4"/>
 <circle cx="1210" cy="1380" r="8" fill="#fff" stroke="#80C241" stroke-width="4"/>
 <circle cx="1100" cy="1380" r="14" fill="#fff" stroke="#1F2933" stroke-width="5"/>
-<text x="948" y="1420" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">오사키</text>
-<text x="948" y="1440" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">大崎  JY24</text>
-<text x="700" y="1420" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">메구로</text>
-<text x="700" y="1439" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">目黒  JY22</text>
-<text x="1300" y="1350" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">다마치</text>
-<text x="1300" y="1369" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">田町  JY27</text>
-<text x="1210" y="1416" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#1F2933" text-anchor="middle">다카나와게이트웨이</text>
-<text x="1210" y="1436" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">高輪ゲートウェイ  JY26</text>
-<text x="1086" y="1418" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">시나가와</text>
-<text x="1086" y="1438" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">品川  JY25</text>
-<text x="820" y="1338" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="middle">고탄다</text>
-<text x="820" y="1358" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="middle">五反田  JY23 · A05</text>
-<text x="558" y="1278" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">에비스</text>
-<text x="558" y="1297" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">恵比寿  JY21</text>
-<text x="558" y="1118" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">하라주쿠</text>
-<text x="558" y="1137" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">原宿  JY19</text>
-<text x="558" y="968" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">신주쿠</text>
-<text x="558" y="987" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">新宿  JY17</text>
-<text x="558" y="888" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">신오쿠보</text>
-<text x="558" y="907" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">新大久保  JY16</text>
-<text x="558" y="808" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">다카다노바바</text>
-<text x="558" y="827" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">高田馬場  JY15</text>
-<text x="558" y="728" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">메지로</text>
-<text x="558" y="747" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">目白  JY14</text>
-<text x="558" y="1192" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">시부야</text>
-<text x="558" y="1212" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">渋谷  JY20</text>
-<text x="558" y="1240" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#6B7280" text-anchor="end">포켓몬센터 시부야(선택)</text>
-<text x="558" y="1042" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">요요기</text>
-<text x="558" y="1062" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">代々木  JY18 · JB11</text>
-<text x="608" y="660" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="start">이케부쿠로</text>
-<text x="608" y="680" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="start">池袋  JY13 · SI01</text>
-<text x="700" y="542" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">오쓰카</text>
-<text x="700" y="560" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">大塚  JY12</text>
-<text x="800" y="542" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">스가모</text>
-<text x="800" y="560" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">巣鴨  JY11</text>
-<text x="900" y="542" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">고마고메</text>
-<text x="900" y="560" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">駒込  JY10</text>
-<text x="1000" y="542" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">다바타</text>
-<text x="1000" y="560" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">田端  JY09</text>
-<text x="1100" y="542" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">니시닛포리</text>
-<text x="1100" y="560" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">西日暮里  JY08</text>
-<text x="1190" y="542" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">닛포리</text>
-<text x="1190" y="560" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">日暮里  JY07</text>
-<text x="1280" y="542" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">우구이스다니</text>
-<text x="1280" y="560" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">鶯谷  JY06</text>
-<text x="1416" y="654" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#5B6673" text-anchor="start">우에노</text>
-<text x="1416" y="672" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">上野  JY05</text>
-<text x="1416" y="728" font-family="Noto Sans CJK KR" font-size="14" font-weight="500" fill="#5B6673" text-anchor="start">오카치마치</text>
-<text x="1382" y="765" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">아키하바라</text>
-<text x="1382" y="785" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">秋葉原  JY03 · JB19</text>
-<text x="1378" y="888" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">간다</text>
-<text x="1378" y="907" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">神田  JY02</text>
-<text x="1378" y="1058" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">유라쿠초</text>
-<text x="1378" y="1077" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">有楽町  JY30</text>
-<text x="1378" y="1138" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">신바시</text>
-<text x="1378" y="1157" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">新橋  JY29</text>
-<text x="1378" y="1218" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">하마마쓰초</text>
-<text x="1378" y="1238" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">浜松町  JY28</text>
-<text x="1378" y="972" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">도쿄</text>
-<text x="1378" y="992" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">東京  JY01</text>
+<text x="948" y="1420" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">오사키</text>
+<text x="948" y="1440" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">大崎  JY24</text>
+<text x="700" y="1420" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">메구로</text>
+<text x="700" y="1439" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">目黒  JY22</text>
+<text x="1300" y="1350" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">다마치</text>
+<text x="1300" y="1369" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">田町  JY27</text>
+<text x="1210" y="1416" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#1F2933" text-anchor="middle">다카나와게이트웨이</text>
+<text x="1210" y="1436" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">高輪ゲートウェイ  JY26</text>
+<text x="1086" y="1418" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">시나가와</text>
+<text x="1086" y="1438" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">品川  JY25</text>
+<text x="820" y="1338" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="middle">고탄다</text>
+<text x="820" y="1358" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="middle">五反田  JY23 · A05</text>
+<text x="558" y="1278" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">에비스</text>
+<text x="558" y="1297" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">恵比寿  JY21</text>
+<text x="558" y="1118" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">하라주쿠</text>
+<text x="558" y="1137" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">原宿  JY19</text>
+<text x="558" y="968" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">신주쿠</text>
+<text x="558" y="987" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">新宿  JY17</text>
+<text x="558" y="888" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">신오쿠보</text>
+<text x="558" y="907" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">新大久保  JY16</text>
+<text x="558" y="808" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">다카다노바바</text>
+<text x="558" y="827" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">高田馬場  JY15</text>
+<text x="558" y="728" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">메지로</text>
+<text x="558" y="747" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">目白  JY14</text>
+<text x="558" y="1192" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">시부야</text>
+<text x="558" y="1212" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">渋谷  JY20</text>
+<text x="558" y="1240" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#6B7280" text-anchor="end">포켓몬센터 시부야(선택)</text>
+<text x="558" y="1042" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">요요기</text>
+<text x="558" y="1062" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">代々木  JY18 · JB11</text>
+<text x="608" y="660" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="start">이케부쿠로</text>
+<text x="608" y="680" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="start">池袋  JY13 · SI01</text>
+<text x="700" y="542" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">오쓰카</text>
+<text x="700" y="560" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">大塚  JY12</text>
+<text x="800" y="542" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">스가모</text>
+<text x="800" y="560" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">巣鴨  JY11</text>
+<text x="900" y="542" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">고마고메</text>
+<text x="900" y="560" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">駒込  JY10</text>
+<text x="1000" y="542" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">다바타</text>
+<text x="1000" y="560" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">田端  JY09</text>
+<text x="1100" y="542" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">니시닛포리</text>
+<text x="1100" y="560" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">西日暮里  JY08</text>
+<text x="1190" y="542" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">닛포리</text>
+<text x="1190" y="560" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">日暮里  JY07</text>
+<text x="1280" y="542" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="middle">우구이스다니</text>
+<text x="1280" y="560" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="middle">鶯谷  JY06</text>
+<text x="1416" y="654" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="start">우에노</text>
+<text x="1416" y="672" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">上野  JY05</text>
+<text x="1416" y="719" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#5B6673" text-anchor="start">오카치마치</text>
+<text x="1416" y="737" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">御徒町  JY04</text>
+<text x="1382" y="765" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">아키하바라</text>
+<text x="1382" y="785" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">秋葉原  JY03 · JB19</text>
+<text x="1378" y="888" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">간다</text>
+<text x="1378" y="907" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">神田  JY02</text>
+<text x="1378" y="1058" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">유라쿠초</text>
+<text x="1378" y="1077" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">有楽町  JY30</text>
+<text x="1378" y="1138" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">신바시</text>
+<text x="1378" y="1157" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">新橋  JY29</text>
+<text x="1378" y="1218" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">하마마쓰초</text>
+<text x="1378" y="1238" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">浜松町  JY28</text>
+<text x="1378" y="972" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="end">도쿄</text>
+<text x="1378" y="992" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="end">東京  JY01</text>
 <circle cx="700" cy="1010" r="8" fill="#fff" stroke="#FFD400" stroke-width="4"/>
 <circle cx="760" cy="950" r="8" fill="#fff" stroke="#FFD400" stroke-width="4"/>
 <circle cx="820" cy="890" r="8" fill="#fff" stroke="#FFD400" stroke-width="4"/>
@@ -133,20 +133,20 @@
 <circle cx="1000" cy="800" r="8" fill="#fff" stroke="#FFD400" stroke-width="4"/>
 <circle cx="1100" cy="800" r="14" fill="#fff" stroke="#1F2933" stroke-width="5"/>
 <circle cx="1210" cy="800" r="8" fill="#fff" stroke="#FFD400" stroke-width="4"/>
-<text x="722" y="1032" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="start">센다가야</text>
-<text x="722" y="1051" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="start">千駄ケ谷  JB12</text>
-<text x="782" y="972" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="start">시나노마치</text>
-<text x="782" y="991" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="start">信濃町  JB13</text>
-<text x="842" y="912" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="start">요쓰야</text>
-<text x="842" y="931" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="start">四ツ谷  JB14</text>
-<text x="854" y="822" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">이치가야</text>
-<text x="854" y="841" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">市ケ谷  JB15</text>
-<text x="1000" y="836" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">이다바시</text>
-<text x="1000" y="855" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">飯田橋  JB16</text>
-<text x="1210" y="836" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">오차노미즈</text>
-<text x="1210" y="855" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">御茶ノ水  JB18</text>
-<text x="1100" y="840" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="middle">스이도바시</text>
-<text x="1100" y="860" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="middle">水道橋  JB17</text>
+<text x="722" y="1032" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="start">센다가야</text>
+<text x="722" y="1051" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="start">千駄ケ谷  JB12</text>
+<text x="782" y="972" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="start">시나노마치</text>
+<text x="782" y="991" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="start">信濃町  JB13</text>
+<text x="842" y="912" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="start">요쓰야</text>
+<text x="842" y="931" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="start">四ツ谷  JB14</text>
+<text x="854" y="822" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="end">이치가야</text>
+<text x="854" y="841" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="end">市ケ谷  JB15</text>
+<text x="1000" y="836" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">이다바시</text>
+<text x="1000" y="855" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">飯田橋  JB16</text>
+<text x="1210" y="836" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">오차노미즈</text>
+<text x="1210" y="855" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">御茶ノ水  JB18</text>
+<text x="1100" y="840" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="middle">스이도바시</text>
+<text x="1100" y="860" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="middle">水道橋  JB17</text>
 <circle cx="930" cy="1550" r="8" fill="#fff" stroke="#E85298" stroke-width="4"/>
 <circle cx="1060" cy="1550" r="8" fill="#fff" stroke="#E85298" stroke-width="4"/>
 <circle cx="1190" cy="1550" r="8" fill="#fff" stroke="#E85298" stroke-width="4"/>
@@ -162,207 +162,206 @@
 <circle cx="1520" cy="610" r="14" fill="#fff" stroke="#1F2933" stroke-width="5"/>
 <circle cx="1670" cy="480" r="8" fill="#fff" stroke="#E85298" stroke-width="4"/>
 <circle cx="1800" cy="480" r="14" fill="#fff" stroke="#1F2933" stroke-width="5"/>
-<text x="930" y="1586" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">다카나와다이</text>
-<text x="930" y="1605" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">高輪台  A06</text>
-<text x="1060" y="1586" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">센가쿠지</text>
-<text x="1060" y="1605" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">泉岳寺  A07</text>
-<text x="1190" y="1586" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">미타</text>
-<text x="1190" y="1605" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">三田  A08</text>
-<text x="1540" y="1262" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">다이몬</text>
-<text x="1540" y="1280" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">大門  A09</text>
-<text x="1540" y="1142" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">신바시</text>
-<text x="1540" y="1160" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">新橋  A10</text>
-<text x="1540" y="1077" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">히가시긴자</text>
-<text x="1540" y="1095" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">東銀座  A11</text>
-<text x="1540" y="1017" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">다카라초</text>
-<text x="1540" y="1035" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">宝町  A12</text>
-<text x="1540" y="952" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">니혼바시</text>
-<text x="1540" y="970" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">日本橋  A13</text>
-<text x="1540" y="892" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">닌교초</text>
-<text x="1540" y="910" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">人形町  A14</text>
-<text x="1540" y="832" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">히가시니혼바시</text>
-<text x="1540" y="850" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">東日本橋  A15</text>
-<text x="1540" y="762" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">아사쿠사바시</text>
-<text x="1540" y="780" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">浅草橋  A16</text>
-<text x="1540" y="692" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">구라마에</text>
-<text x="1540" y="710" font-family="Noto Sans CJK JP" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">蔵前  A17</text>
-<text x="1548" y="618" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="start">아사쿠사</text>
-<text x="1548" y="638" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="start">浅草  A18</text>
-<text x="1670" y="520" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">혼조아즈마바시</text>
-<text x="1670" y="539" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">本所吾妻橋  A19</text>
-<text x="1830" y="486" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="start">오시아게</text>
-<text x="1830" y="506" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="start">押上  A20</text>
+<text x="930" y="1586" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">다카나와다이</text>
+<text x="930" y="1605" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">高輪台  A06</text>
+<text x="1060" y="1586" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">센가쿠지</text>
+<text x="1060" y="1605" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">泉岳寺  A07</text>
+<text x="1190" y="1586" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">미타</text>
+<text x="1190" y="1605" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">三田  A08</text>
+<text x="1540" y="1262" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">다이몬</text>
+<text x="1540" y="1280" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">大門  A09</text>
+<text x="1540" y="1142" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">신바시</text>
+<text x="1540" y="1160" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">新橋  A10</text>
+<text x="1540" y="1077" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">히가시긴자</text>
+<text x="1540" y="1095" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">東銀座  A11</text>
+<text x="1540" y="1017" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">다카라초</text>
+<text x="1540" y="1035" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">宝町  A12</text>
+<text x="1540" y="952" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">니혼바시</text>
+<text x="1540" y="970" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">日本橋  A13</text>
+<text x="1540" y="892" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">닌교초</text>
+<text x="1540" y="910" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">人形町  A14</text>
+<text x="1540" y="832" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">히가시니혼바시</text>
+<text x="1540" y="850" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">東日本橋  A15</text>
+<text x="1540" y="762" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">아사쿠사바시</text>
+<text x="1540" y="780" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">浅草橋  A16</text>
+<text x="1540" y="692" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">구라마에</text>
+<text x="1540" y="710" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" font-weight="400" fill="#7B8794" text-anchor="start">蔵前  A17</text>
+<text x="1548" y="618" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="start">아사쿠사</text>
+<text x="1548" y="638" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="start">浅草  A18</text>
+<text x="1670" y="520" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">혼조아즈마바시</text>
+<text x="1670" y="539" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">本所吾妻橋  A19</text>
+<text x="1830" y="486" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="start">오시아게</text>
+<text x="1830" y="506" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="start">押上  A20</text>
 <circle cx="505" cy="650" r="8" fill="#fff" stroke="#F39800" stroke-width="4"/>
 <circle cx="430" cy="650" r="8" fill="#fff" stroke="#F39800" stroke-width="4"/>
 <circle cx="355" cy="650" r="8" fill="#fff" stroke="#F39800" stroke-width="4"/>
 <circle cx="280" cy="650" r="8" fill="#fff" stroke="#F39800" stroke-width="4"/>
 <circle cx="205" cy="650" r="8" fill="#fff" stroke="#F39800" stroke-width="4"/>
 <circle cx="205" cy="465" r="14" fill="#fff" stroke="#1F2933" stroke-width="5"/>
-<text x="501" y="628" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#1F2933" transform="rotate(-40 501 628)">시이나마치 <tspan font-family="Noto Sans CJK JP" font-size="12" fill="#7B8794">椎名町 SI02</tspan></text>
-<text x="426" y="628" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#1F2933" transform="rotate(-40 426 628)">히가시나가사키 <tspan font-family="Noto Sans CJK JP" font-size="12" fill="#7B8794">東長崎 SI03</tspan></text>
-<text x="351" y="628" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#1F2933" transform="rotate(-40 351 628)">에코다 <tspan font-family="Noto Sans CJK JP" font-size="12" fill="#7B8794">江古田 SI04</tspan></text>
-<text x="276" y="628" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#1F2933" transform="rotate(-40 276 628)">사쿠라다이 <tspan font-family="Noto Sans CJK JP" font-size="12" fill="#7B8794">桜台 SI05</tspan></text>
-<text x="205" y="690" font-family="Noto Sans CJK KR" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">네리마</text>
-<text x="205" y="709" font-family="Noto Sans CJK JP" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">練馬  SI06</text>
-<text x="235" y="462" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="start">도시마엔</text>
-<text x="235" y="482" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="start">豊島園  SI39</text>
+<text x="501" y="628" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#1F2933" transform="rotate(-40 501 628)">시이나마치 <tspan font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" fill="#7B8794">椎名町 SI02</tspan></text>
+<text x="426" y="628" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#1F2933" transform="rotate(-40 426 628)">히가시나가사키 <tspan font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" fill="#7B8794">東長崎 SI03</tspan></text>
+<text x="351" y="628" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#1F2933" transform="rotate(-40 351 628)">에코다 <tspan font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" fill="#7B8794">江古田 SI04</tspan></text>
+<text x="276" y="628" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#1F2933" transform="rotate(-40 276 628)">사쿠라다이 <tspan font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="12" fill="#7B8794">桜台 SI05</tspan></text>
+<text x="205" y="690" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500" fill="#1F2933" text-anchor="middle">네리마</text>
+<text x="205" y="709" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="13" font-weight="400" fill="#7B8794" text-anchor="middle">練馬  SI06</text>
+<text x="235" y="462" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="start">도시마엔</text>
+<text x="235" y="482" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="start">豊島園  SI39</text>
 <circle cx="1450" cy="980" r="8" fill="#fff" stroke="#D7141A" stroke-width="4"/>
 <circle cx="1940" cy="980" r="16" fill="#fff" stroke="#1F2933" stroke-width="5"/>
-<text x="1940" y="1032" font-family="Noto Sans CJK KR" font-size="21" font-weight="700" fill="#1F2933" text-anchor="middle">나리타공항 제2·3터미널</text>
-<text x="1940" y="1054" font-family="Noto Sans CJK JP" font-size="14" font-weight="400" fill="#7B8794" text-anchor="middle">成田空港 空港第2ビル駅</text>
-<text x="1940" y="1078" font-family="Noto Sans CJK KR" font-size="15" font-weight="400" fill="#5B6673" text-anchor="middle">WE501 도착: 제2터미널</text>
-<text x="1460" y="956" font-family="Noto Sans CJK KR" font-size="13" font-weight="700" fill="#D7141A" text-anchor="middle">N'EX 정차</text>
+<text x="1940" y="1032" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="middle">나리타공항 제2·3터미널</text>
+<text x="1940" y="1054" font-family="'Noto Sans CJK JP', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="14" font-weight="400" fill="#7B8794" text-anchor="middle">成田空港 空港第2ビル駅</text>
+<text x="1940" y="1078" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="400" fill="#5B6673" text-anchor="middle">WE501 도착: 제2터미널</text>
+<text x="1460" y="956" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="700" fill="#D7141A" text-anchor="middle">N'EX 정차</text>
 <path d="M960,1512 c-12,-16 -16,-22 -16,-30 a16,16 0 1,1 32,0 c0,8 -4,14 -16,30z" fill="#111827"/>
 <circle cx="960" cy="1482" r="6" fill="#fff"/>
-<text x="985" y="1508" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933" text-anchor="start">출발 기준</text>
+<text x="985" y="1508" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933" text-anchor="start">출발 기준</text>
 <path d="M1100,770 c-12,-16 -16,-22 -16,-30 a16,16 0 1,1 32,0 c0,8 -4,14 -16,30z" fill="#6D28D9"/>
 <circle cx="1100" cy="740" r="6" fill="#fff"/>
-<text x="1100" y="720" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#6D28D9" text-anchor="middle">도쿄돔시티</text>
-<text x="1100" y="700" font-family="Noto Sans CJK KR" font-size="12" font-weight="400" fill="#1F2933" text-anchor="start"></text>
+<text x="1100" y="720" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#6D28D9" text-anchor="middle">도쿄돔시티</text>
 <path d="M1640,660 c-12,-16 -16,-22 -16,-30 a16,16 0 1,1 32,0 c0,8 -4,14 -16,30z" fill="#C2410C"/>
 <circle cx="1640" cy="630" r="6" fill="#fff"/>
-<text x="1660" y="668" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#C2410C" text-anchor="start">센소지</text>
+<text x="1660" y="668" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#C2410C" text-anchor="start">센소지</text>
 <path d="M1800,465 c-12,-16 -16,-22 -16,-30 a16,16 0 1,1 32,0 c0,8 -4,14 -16,30z" fill="#C2410C"/>
 <circle cx="1800" cy="435" r="6" fill="#fff"/>
-<text x="1800" y="400" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#C2410C" text-anchor="middle">스카이트리·소라마치</text>
-<text x="1800" y="422" font-family="Noto Sans CJK KR" font-size="15" font-weight="500" fill="#C2410C" text-anchor="middle">포켓몬센터 스카이트리타운</text>
+<text x="1800" y="400" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#C2410C" text-anchor="middle">스카이트리·소라마치</text>
+<text x="1800" y="422" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="500" fill="#C2410C" text-anchor="middle">포켓몬센터 스카이트리타운</text>
 <path d="M1310,1290 c-12,-16 -16,-22 -16,-30 a16,16 0 1,1 32,0 c0,8 -4,14 -16,30z" fill="#6B7280"/>
 <circle cx="1310" cy="1260" r="6" fill="#fff"/>
-<text x="1288" y="1270" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#6B7280" text-anchor="end">도쿄타워</text>
-<text x="1288" y="1292" font-family="Noto Sans CJK KR" font-size="14" font-weight="400" fill="#5B6673" text-anchor="end">하마마쓰초에서 도보 약 15분</text>
+<text x="1288" y="1270" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#6B7280" text-anchor="end">도쿄타워</text>
+<text x="1288" y="1292" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="400" fill="#5B6673" text-anchor="end">하마마쓰초에서 도보 약 15분</text>
 <path d="M205,460 c-12,-16 -16,-22 -16,-30 a16,16 0 1,1 32,0 c0,8 -4,14 -16,30z" fill="#6B7280"/>
 <circle cx="205" cy="430" r="6" fill="#fff"/>
-<text x="235" y="508" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#6B7280" text-anchor="start">해리포터 스튜디오 투어</text>
-<text x="1270" y="745" font-family="Noto Sans CJK KR" font-size="15" font-weight="700" fill="#6D28D9" text-anchor="end">전자상가·악기점</text>
+<text x="235" y="508" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#6B7280" text-anchor="start">해리포터 스튜디오 투어</text>
+<text x="1270" y="745" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700" fill="#6D28D9" text-anchor="end">전자상가·악기점</text>
 <rect x="1667.5" y="925" width="75" height="30" rx="15" fill="#1D4ED8"/>
-<text x="1705" y="946" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1일차</text>
+<text x="1705" y="946" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1일차</text>
 <rect x="1667.5" y="890" width="75" height="30" rx="15" fill="#0F766E"/>
-<text x="1705" y="911" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">4일차</text>
+<text x="1705" y="911" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">4일차</text>
 <rect x="992.5" y="1335" width="75" height="30" rx="15" fill="#1D4ED8"/>
-<text x="1030" y="1356" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1일차</text>
+<text x="1030" y="1356" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1일차</text>
 <rect x="992.5" y="1300" width="75" height="30" rx="15" fill="#0F766E"/>
-<text x="1030" y="1321" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">4일차</text>
+<text x="1030" y="1321" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">4일차</text>
 <rect x="852.5" y="1285" width="75" height="30" rx="15" fill="#C2410C"/>
-<text x="890" y="1306" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2일차</text>
+<text x="890" y="1306" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2일차</text>
 <rect x="852.5" y="1250" width="75" height="30" rx="15" fill="#6D28D9"/>
-<text x="890" y="1271" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차</text>
+<text x="890" y="1271" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차</text>
 <rect x="1087.5" y="1505" width="75" height="30" rx="15" fill="#C2410C"/>
-<text x="1125" y="1526" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2일차</text>
+<text x="1125" y="1526" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2일차</text>
 <rect x="1427.5" y="535" width="75" height="30" rx="15" fill="#C2410C"/>
-<text x="1465" y="556" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2일차</text>
+<text x="1465" y="556" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2일차</text>
 <rect x="602.5" y="1235" width="75" height="30" rx="15" fill="#6D28D9"/>
-<text x="640" y="1256" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차</text>
+<text x="640" y="1256" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차</text>
 <rect x="662.5" y="925" width="75" height="30" rx="15" fill="#6D28D9"/>
-<text x="700" y="946" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차</text>
+<text x="700" y="946" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차</text>
 <rect x="1134.0" y="880" width="132" height="30" rx="15" fill="#6D28D9"/>
-<text x="1200" y="901" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차 오후</text>
+<text x="1200" y="901" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차 오후</text>
 <rect x="1264.0" y="1005" width="132" height="30" rx="15" fill="#6D28D9"/>
-<text x="1330" y="1026" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차 귀가</text>
+<text x="1330" y="1026" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차 귀가</text>
 <rect x="362.0" y="690" width="56" height="30" rx="15" fill="#6B7280"/>
-<text x="390" y="711" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">선택</text>
+<text x="390" y="711" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">선택</text>
 <rect x="612.0" y="795" width="56" height="30" rx="15" fill="#6B7280"/>
-<text x="640" y="816" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">선택</text>
+<text x="640" y="816" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">선택</text>
 <rect x="2120" y="200" width="650" height="1490" rx="28" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
-<text x="2156" y="264" font-family="Noto Sans CJK KR" font-size="32" font-weight="700" fill="#1F2933" text-anchor="start">날짜별 이동</text>
+<text x="2156" y="264" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="32" font-weight="700" fill="#1F2933" text-anchor="start">날짜별 이동</text>
 <rect x="2144" y="320" width="602" height="206" rx="18" fill="#FAFAF8" stroke="#ECE9E2"/>
 <rect x="2144" y="320" width="10" height="206" rx="5" fill="#1D4ED8"/>
 <rect x="2174.5" y="341" width="75" height="30" rx="15" fill="#1D4ED8"/>
-<text x="2212" y="362" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1일차</text>
-<text x="2260" y="364" font-family="Noto Sans CJK KR" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">첫째 날  도착 → 오사키</text>
-<text x="2172" y="410" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">나리타공항T2</text>
+<text x="2212" y="362" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1일차</text>
+<text x="2260" y="364" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">첫째 날  도착 → 오사키</text>
+<text x="2172" y="410" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">나리타공항T2</text>
 <rect x="2313" y="390" width="90" height="28" rx="6" fill="#D7141A"/>
-<text x="2358.0" y="410" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">N'EX</text>
-<text x="2411" y="410" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">시나가와</text>
+<text x="2358.0" y="410" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">N'EX</text>
+<text x="2411" y="410" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">시나가와</text>
 <rect x="2172" y="434" width="175" height="28" rx="6" fill="#80C241"/>
-<text x="2259.5" y="454" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">야마노테 1정거장</text>
-<text x="2355" y="454" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
-<text x="2172" y="500" font-family="Noto Sans CJK KR" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">N'EX는 오사키에 서지 않아 시나가와에서 갈아탑니다.</text>
+<text x="2259.5" y="454" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">야마노테 1정거장</text>
+<text x="2355" y="454" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2172" y="500" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">N'EX는 오사키에 서지 않아 시나가와에서 갈아탑니다.</text>
 <rect x="2144" y="544" width="602" height="250" rx="18" fill="#FAFAF8" stroke="#ECE9E2"/>
 <rect x="2144" y="544" width="10" height="250" rx="5" fill="#C2410C"/>
 <rect x="2174.5" y="565" width="75" height="30" rx="15" fill="#C2410C"/>
-<text x="2212" y="586" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2일차</text>
-<text x="2260" y="588" font-family="Noto Sans CJK KR" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">둘째 날  아사쿠사·스카이트리</text>
-<text x="2172" y="634" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2212" y="586" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2일차</text>
+<text x="2260" y="588" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">둘째 날  아사쿠사·스카이트리</text>
+<text x="2172" y="634" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
 <rect x="2237" y="614" width="141" height="28" rx="6" fill="#80C241"/>
-<text x="2307.5" y="634" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선 1정거장</text>
-<text x="2386" y="634" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">고탄다</text>
+<text x="2307.5" y="634" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선 1정거장</text>
+<text x="2386" y="634" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">고탄다</text>
 <rect x="2172" y="658" width="107" height="28" rx="6" fill="#E85298"/>
-<text x="2225.5" y="678" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">아사쿠사선</text>
-<text x="2287" y="678" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">아사쿠사</text>
+<text x="2225.5" y="678" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">아사쿠사선</text>
+<text x="2287" y="678" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">아사쿠사</text>
 <rect x="2371" y="658" width="90" height="28" rx="6" fill="#E85298"/>
-<text x="2416.0" y="678" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">2정거장</text>
-<text x="2469" y="678" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오시아게</text>
-<text x="2172" y="722" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">귀가: 오시아게</text>
-<rect x="2332" y="702" width="22" height="28" rx="6" fill="#E85298"/>
-<text x="2343.0" y="722" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#fff" text-anchor="middle"></text>
-<text x="2362" y="722" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">고탄다</text>
-<rect x="2427" y="702" width="22" height="28" rx="6" fill="#80C241"/>
-<text x="2438.0" y="722" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle"></text>
-<text x="2457" y="722" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
-<text x="2172" y="768" font-family="Noto Sans CJK KR" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">고탄다에서 JR→도에이로 개찰을 바꿉니다. 오시아게 B3에서 소라마치 4층.</text>
+<text x="2416.0" y="678" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">2정거장</text>
+<text x="2469" y="678" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오시아게</text>
+<text x="2172" y="722" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">귀가: 오시아게</text>
+<rect x="2316" y="702" width="107" height="28" rx="6" fill="#E85298"/>
+<text x="2369.5" y="722" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">아사쿠사선</text>
+<text x="2431" y="722" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">고탄다</text>
+<rect x="2496" y="702" width="141" height="28" rx="6" fill="#80C241"/>
+<text x="2566.5" y="722" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">내선 1정거장</text>
+<text x="2645" y="722" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2172" y="768" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">고탄다에서 JR→도에이로 개찰을 바꿉니다. 오시아게 B3에서 소라마치 4층.</text>
 <rect x="2144" y="812" width="602" height="250" rx="18" fill="#FAFAF8" stroke="#ECE9E2"/>
 <rect x="2144" y="812" width="10" height="250" rx="5" fill="#6D28D9"/>
 <rect x="2174.5" y="833" width="75" height="30" rx="15" fill="#6D28D9"/>
-<text x="2212" y="854" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차</text>
-<text x="2260" y="856" font-family="Noto Sans CJK KR" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">셋째 날  도쿄돔시티 + 오후 선택</text>
-<text x="2172" y="902" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2212" y="854" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3일차</text>
+<text x="2260" y="856" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">셋째 날  도쿄돔시티 + 오후 선택</text>
+<text x="2172" y="902" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
 <rect x="2237" y="882" width="56" height="28" rx="6" fill="#80C241"/>
-<text x="2265.0" y="902" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선</text>
-<text x="2301" y="902" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">요요기</text>
+<text x="2265.0" y="902" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선</text>
+<text x="2301" y="902" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">요요기</text>
 <rect x="2366" y="882" width="90" height="28" rx="6" fill="#FFD400"/>
-<text x="2411.0" y="902" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">각역정차</text>
-<text x="2172" y="946" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">스이도바시(東口)</text>
-<text x="2351" y="946" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">→ 도쿄돔시티</text>
-<text x="2172" y="990" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오후A</text>
+<text x="2411.0" y="902" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">각역정차</text>
+<text x="2172" y="946" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">스이도바시(東口)</text>
+<text x="2351" y="946" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">→ 도쿄돔시티</text>
+<text x="2172" y="990" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오후A</text>
 <rect x="2237" y="970" width="90" height="28" rx="6" fill="#FFD400"/>
-<text x="2282.0" y="990" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">2정거장</text>
-<text x="2335" y="990" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">아키하바라</text>
-<rect x="2438" y="970" width="22" height="28" rx="6" fill="#80C241"/>
-<text x="2449.0" y="990" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle"></text>
-<text x="2468" y="990" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
-<text x="2172" y="1036" font-family="Noto Sans CJK KR" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">오후는 A 아키하바라 / B 시부야 / C 바로 귀가 중 하나. 귀가 경로는 추정.</text>
+<text x="2282.0" y="990" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">2정거장</text>
+<text x="2335" y="990" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">아키하바라</text>
+<rect x="2438" y="970" width="141" height="28" rx="6" fill="#80C241"/>
+<text x="2508.5" y="990" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선 9정거장</text>
+<text x="2587" y="990" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2172" y="1036" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">오후는 A 아키하바라 / B 시부야 / C 바로 귀가 중 하나. 귀가 경로는 추정.</text>
 <rect x="2144" y="1080" width="602" height="162" rx="18" fill="#FAFAF8" stroke="#ECE9E2"/>
 <rect x="2144" y="1080" width="10" height="162" rx="5" fill="#0F766E"/>
 <rect x="2174.5" y="1101" width="75" height="30" rx="15" fill="#0F766E"/>
-<text x="2212" y="1122" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">4일차</text>
-<text x="2260" y="1124" font-family="Noto Sans CJK KR" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">넷째 날  체크아웃 → 공항 (조건부)</text>
-<text x="2172" y="1170" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2212" y="1122" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">4일차</text>
+<text x="2260" y="1124" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">넷째 날  체크아웃 → 공항 (조건부)</text>
+<text x="2172" y="1170" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
 <rect x="2237" y="1150" width="90" height="28" rx="6" fill="#80C241"/>
-<text x="2282.0" y="1170" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">1정거장</text>
-<text x="2335" y="1170" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">시나가와</text>
+<text x="2282.0" y="1170" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">1정거장</text>
+<text x="2335" y="1170" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">시나가와</text>
 <rect x="2419" y="1150" width="90" height="28" rx="6" fill="#D7141A"/>
-<text x="2464.0" y="1170" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">N'EX</text>
-<text x="2517" y="1170" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">나리타</text>
-<text x="2172" y="1216" font-family="Noto Sans CJK KR" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">귀국 항공편이 아직 확인되지 않아 나리타일 때만 쓰는 경로입니다.</text>
+<text x="2464.0" y="1170" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">N'EX</text>
+<text x="2517" y="1170" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">나리타</text>
+<text x="2172" y="1216" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">귀국 항공편이 아직 확인되지 않아 나리타일 때만 쓰는 경로입니다.</text>
 <rect x="2144" y="1260" width="602" height="294" rx="18" fill="#FAFAF8" stroke="#ECE9E2"/>
 <rect x="2144" y="1260" width="10" height="294" rx="5" fill="#6B7280"/>
 <rect x="2184.0" y="1281" width="56" height="30" rx="15" fill="#6B7280"/>
-<text x="2212" y="1302" font-family="Noto Sans CJK KR" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">선택</text>
-<text x="2260" y="1304" font-family="Noto Sans CJK KR" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">날짜 미정  선택 방문지</text>
-<text x="2172" y="1350" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">해리포터</text>
-<text x="2256" y="1350" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2212" y="1302" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">선택</text>
+<text x="2260" y="1304" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">날짜 미정  선택 방문지</text>
+<text x="2172" y="1350" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">해리포터</text>
+<text x="2256" y="1350" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
 <rect x="2321" y="1330" width="56" height="28" rx="6" fill="#80C241"/>
-<text x="2349.0" y="1350" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선</text>
-<text x="2385" y="1350" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">이케부쿠로</text>
+<text x="2349.0" y="1350" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선</text>
+<text x="2385" y="1350" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">이케부쿠로</text>
 <rect x="2172" y="1374" width="73" height="28" rx="6" fill="#F39800"/>
-<text x="2208.5" y="1394" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">세이부</text>
-<text x="2253" y="1394" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">네리마</text>
+<text x="2208.5" y="1394" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">세이부</text>
+<text x="2253" y="1394" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">네리마</text>
 <rect x="2318" y="1374" width="90" height="28" rx="6" fill="#F39800"/>
-<text x="2363.0" y="1394" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">도시마선</text>
-<text x="2416" y="1394" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">도시마엔</text>
-<text x="2172" y="1438" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">도쿄타워</text>
-<text x="2256" y="1438" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2363.0" y="1394" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">도시마선</text>
+<text x="2416" y="1394" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">도시마엔</text>
+<text x="2172" y="1438" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">도쿄타워</text>
+<text x="2256" y="1438" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
 <rect x="2321" y="1418" width="141" height="28" rx="6" fill="#80C241"/>
-<text x="2391.5" y="1438" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">내선 4정거장</text>
-<text x="2470" y="1438" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">하마마쓰초</text>
-<text x="2172" y="1482" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">시부야</text>
-<text x="2237" y="1482" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
+<text x="2391.5" y="1438" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">내선 4정거장</text>
+<text x="2470" y="1438" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">하마마쓰초</text>
+<text x="2172" y="1482" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">시부야</text>
+<text x="2237" y="1482" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">오사키</text>
 <rect x="2302" y="1462" width="141" height="28" rx="6" fill="#80C241"/>
-<text x="2372.5" y="1482" font-family="Noto Sans CJK KR" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선 4정거장</text>
-<text x="2451" y="1482" font-family="Noto Sans CJK KR" font-size="19" font-weight="700" fill="#1F2933">시부야</text>
-<text x="2172" y="1528" font-family="Noto Sans CJK KR" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">시부야 PARCO는 1/1~1/2 휴관. 이케부쿠로는 JR·세이부 개찰이 떨어져 있습니다.</text>
-<text x="60" y="1740" font-family="Noto Sans CJK KR" font-size="20" font-weight="500" fill="#1F2933" text-anchor="start">읽는 법  색이 진한 선 = 이번 여행에서 타는 구간 · 회색 선 = 타지 않는 구간 · 날짜 표시 = 그 구간을 쓰는 날 · 점선 = 도보</text>
-<text x="60" y="1780" font-family="Noto Sans CJK KR" font-size="18" font-weight="400" fill="#5B6673" text-anchor="start">공식 노선 색과 역 순서·역 번호를 따라 새로 그린 개념도입니다. 실제 거리·방향과 다르며, 공식 노선도 이미지를 복제하지 않았습니다. 세이부선 색은 근사값입니다.</text>
-<text x="60" y="1814" font-family="Noto Sans CJK KR" font-size="18" font-weight="400" fill="#5B6673" text-anchor="start">자료: JR동일본 역 정보 · 도쿄도교통국 아사쿠사선 역 목록 · 세이부철도 도시마엔역 안내 · 드라이브 '교통편 최신본'(2026.12.11). 연말연시 감축 운행·엘리베이터 운영은 당일 다시 확인하세요.</text>
-<text x="60" y="1848" font-family="Noto Sans CJK KR" font-size="16" font-weight="400" fill="#9AA5B1" text-anchor="start">작성 2026.12.13</text>
+<text x="2372.5" y="1482" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">외선 4정거장</text>
+<text x="2451" y="1482" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#1F2933">시부야</text>
+<text x="2172" y="1528" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="400" fill="#5B6673" text-anchor="start">시부야 PARCO는 1/1~1/2 휴관. 이케부쿠로는 JR·세이부 개찰이 떨어져 있습니다.</text>
+<text x="60" y="1740" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="20" font-weight="500" fill="#1F2933" text-anchor="start">읽는 법  색이 진한 선 = 이번 여행에서 타는 구간 · 회색 선 = 타지 않는 구간 · 날짜 표시 = 그 구간을 쓰는 날 · 점선 = 도보</text>
+<text x="60" y="1780" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="400" fill="#5B6673" text-anchor="start">공식 노선 색과 역 순서·역 번호를 따라 새로 그린 개념도입니다. 실제 거리·방향과 다르며, 공식 노선도 이미지를 복제하지 않았습니다. 세이부선 색은 근사값입니다.</text>
+<text x="60" y="1814" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="18" font-weight="400" fill="#5B6673" text-anchor="start">자료: JR동일본 역 정보 · 도쿄도교통국 아사쿠사선 역 목록 · 세이부철도 도시마엔역 안내 · 드라이브 '교통편 최신본'(2026.12.11). 연말연시 감축 운행·엘리베이터 운영은 당일 다시 확인하세요.</text>
+<text x="60" y="1848" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="400" fill="#9AA5B1" text-anchor="start">작성 2026.12.13</text>
 </svg>
